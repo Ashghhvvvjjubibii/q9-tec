@@ -1,0 +1,35 @@
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+*.tmp
+*.temp
+~*
+
+# Logs
+*.log
+
+# Dependências
+node_modules/
+npm-debug.log*
+
+# Arquivos de build
+dist/
+build/
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Arquivos de deploy temporários
+*.bat
+deploy-*.txt
+push-commands.txt
+upload-github.txt
+vercel-deploy.txt
+
+# Pastas temporárias
+Nova pasta/
