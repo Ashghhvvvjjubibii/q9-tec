@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitTracker Pro - App Fitness | Q9 Technologies</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .phone-mockup {
+            background: #1a1a1a;
+            border-radius: 30px;
+            padding: 20px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+        }
+        .screen {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            border-radius: 20px;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-16">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">FitTracker Pro</h1>
+            <p class="text-xl mb-8">Seu personal trainer no bolso</p>
+            <div class="flex justify-center space-x-4">
+                <button class="bg-white text-purple-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition">
+                    <i data-feather="download" class="inline w-5 h-5 mr-2"></i>
+                    Download iOS
+                </button>
+                <button class="bg-green-500 text-white px-8 py-3 rounded-full font-semibold hover:bg-green-600 transition">
+                    <i data-feather="download" class="inline w-5 h-5 mr-2"></i>
+                    Download Android
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- App Preview -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">Transforme seu corpo com tecnologia</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-purple-100 p-3 rounded-full">
+                                <i data-feather="activity" class="text-purple-600 w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg">Treinos Personalizados</h3>
+                                <p class="text-gray-600">IA cria treinos únicos baseados no seu perfil e objetivos</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-blue-100 p-3 rounded-full">
+                                <i data-feather="trending-up" class="text-blue-600 w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg">Acompanhamento em Tempo Real</h3>
+                                <p class="text-gray-600">Monitore progresso, calorias e performance instantaneamente</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-green-100 p-3 rounded-full">
+                                <i data-feather="users" class="text-green-600 w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg">Comunidade Ativa</h3>
+                                <p class="text-gray-600">Conecte-se com outros usuários e compartilhe conquistas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Phone Mockup -->
+                <div class="flex justify-center">
+                    <div class="phone-mockup">
+                        <div class="screen w-64 h-96 relative">
+                            <!-- App Interface -->
+                            <div class="absolute inset-0 p-6 text-white">
+                                <div class="flex justify-between items-center mb-8">
+                                    <h3 class="text-xl font-bold">FitTracker</h3>
+                                    <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
+                                        <i data-feather="user" class="w-5 h-5"></i>
+                                    </div>
+                                </div>
+                                
+                                <div class="bg-white/20 rounded-2xl p-4 mb-6">
+                                    <h4 class="font-semibold mb-2">Treino de Hoje</h4>
+                                    <p class="text-sm opacity-80">Peito e Tríceps - 45min</p>
+                                    <div class="mt-3 bg-white/30 rounded-full h-2">
+                                        <div class="bg-white rounded-full h-2 w-3/4"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div class="bg-white/20 rounded-xl p-3 text-center">
+                                        <i data-feather="zap" class="w-6 h-6 mx-auto mb-2"></i>
+                                        <p class="text-xs">Calorias</p>
+                                        <p class="font-bold">342</p>
+                                    </div>
+                                    <div class="bg-white/20 rounded-xl p-3 text-center">
+                                        <i data-feather="clock" class="w-6 h-6 mx-auto mb-2"></i>
+                                        <p class="text-xs">Tempo</p>
+                                        <p class="font-bold">28min</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16">Recursos Principais</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="smartphone" class="text-purple-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Interface Intuitiva</h3>
+                    <p class="text-gray-600">Design moderno e fácil de usar para todos os níveis</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="wifi-off" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Modo Offline</h3>
+                    <p class="text-gray-600">Treine mesmo sem conexão com a internet</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="bell" class="text-green-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Lembretes Inteligentes</h3>
+                    <p class="text-gray-600">Notificações personalizadas para manter a rotina</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="gradient-bg text-white py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-4">Comece sua jornada fitness hoje</h2>
+            <p class="text-xl mb-8">Baixe grátis e transforme seu corpo em 30 dias</p>
+            <button class="bg-white text-purple-600 px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-100 transition">
+                Baixar Agora - Grátis
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2024 Q9 Technologies Angola. Todos os direitos reservados.</p>
+            <p class="mt-2 text-gray-400">FitTracker Pro - Desenvolvido com ❤️ em Angola</p>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
