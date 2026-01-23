@@ -754,6 +754,12 @@
                 a[href^="#"] {
                     scroll-behavior: smooth;
                 }
+                
+                /* Animação para filtro de projetos */
+                @keyframes fadeIn {
+                    from { opacity: 0; transform: translateY(20px); }
+                    to { opacity: 1; transform: translateY(0); }
+                }
             `;
             document.head.appendChild(style);
         }
@@ -975,6 +981,41 @@
                 window.open('index (1).html', '_blank');
             }
         }
+        
+        // FILTRO DE PROJETOS
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.project-filter');
+            const projectItems = document.querySelectorAll('.project-item');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const filter = button.dataset.filter;
+                    
+                    // Atualizar botões ativos
+                    filterButtons.forEach(btn => {
+                        btn.classList.remove('bg-secondary', 'text-primary');
+                        btn.classList.add('bg-white', 'text-gray-700');
+                    });
+                    button.classList.remove('bg-white', 'text-gray-700');
+                    button.classList.add('bg-secondary', 'text-primary');
+                    
+                    // Filtrar projetos
+                    projectItems.forEach(item => {
+                        if (filter === 'all' || item.dataset.category === filter) {
+                            item.style.display = 'block';
+                            item.style.animation = 'fadeIn 0.5s ease-in-out';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+            
+            // Ativar filtro "Todos" por padrão
+            if (filterButtons.length > 0) {
+                filterButtons[0].click();
+            }
+        });
     </script>
 </body>
 </html>
